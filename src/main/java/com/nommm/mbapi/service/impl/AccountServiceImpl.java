@@ -31,6 +31,7 @@ public class AccountServiceImpl implements AccountService {
     private final AccountNumberGenerator accountNumberGenerator;
     private final ApplicationContext applicationContext;
 
+
     @Override
     public AccountResponse createAccount(CreateAccountRequest createAccountRequest) {
 

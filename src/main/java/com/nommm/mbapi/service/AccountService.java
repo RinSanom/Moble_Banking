@@ -8,6 +8,7 @@ import java.util.List;
 
 public interface AccountService {
 
+
     AccountResponse createAccount(CreateAccountRequest createAccountRequest);
 
     List<AccountResponse> findAll();

@@ -72,5 +72,4 @@ public class AccountController {
     public void disableByActNo(@PathVariable String actNo) {
         accountService.disableByActNo(actNo);
     }
-
 }
